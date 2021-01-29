@@ -16,6 +16,6 @@
 
 **Poison:** Poison a random knight. He loses 10 HP every round.
 
-Revive: Revive a random player (of your team).
+**Revive:** Revive a random player (of your team).
 
-Shield of Protection: You can't be attacked by traitors this night.
+**Shield of Protection:** You can't be attacked by traitors this night.
